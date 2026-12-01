@@ -1,6 +1,6 @@
 # Agent Studio：本地工具增强型 Agent 系统
 
-本项目为实训 B 方向团队项目，基于 Python 3.10 和本地 Qwen 模型实现。系统将 Agent Runtime、Skill、Tool Layer、本地大模型和 Memory 五个模块组合为完整闭环，同时提供命令行、模块化 Web Demo 和统一 Agent Studio Web 三种运行入口。
+本项目基于 Python 3.10 和本地 Qwen 模型实现。系统将 Agent Runtime、Skill、Tool Layer、本地大模型和 Memory 五个模块组合为完整闭环，同时提供命令行、模块化 Web Demo 和统一 Agent Studio Web 三种运行入口。
 
 ---
 
